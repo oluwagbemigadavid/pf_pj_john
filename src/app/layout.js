@@ -1,8 +1,8 @@
 import "./globals.css";
 
 export const metadata = {
-  title: "Maily - Branding Portfolio",
-  description: "Branding that you need indeed.",
+  title: "John - Brand Identity & Package Designer",
+  description: "Portfolio of John, a Brand Identity & Package Designer based in Tokyo, specializing in bold visual identities and packaging.",
 };
 
 export default function RootLayout({ children }) {
