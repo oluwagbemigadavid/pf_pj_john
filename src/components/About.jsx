@@ -31,7 +31,7 @@ const About = () => {
                     viewport={{ once: true }}
                     transition={{ duration: 0.6 }}
                 >
-                    <h2 className="text-5xl md:text-7xl font-bold tracking-tighter mb-8">Meet John</h2>
+                    <h2 className="text-5xl md:text-7xl  tracking-tighter mb-8">Meet John</h2>
                     <p className="text-lg text-gray-400 mb-12 leading-relaxed max-w-lg">
                         I'm John, a passionate Brand Identity & Package Designer based in Tokyo. I specialize in crafting bold visual identities and packaging that captivate and inspire, blending creativity with strategy to elevate brands.
                     </p>
@@ -105,7 +105,7 @@ const About = () => {
                 <div className="flex gap-4 overflow-x-auto pb-8 scrollbar-hide -mx-6 px-6 md:mx-0 md:px-0">
                     {[
                         "https://images.unsplash.com/photo-1605721911519-3dfeb3be25e7?q=80&w=1200",
-                        "https://images.unsplash.com/photo-1596462502278-27bfdd403348?q=80&w=1200",
+                        "https://images.unsplash.com/photo-1562931715-536816af4a8a?q=80&w=1287&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
                         "https://images.unsplash.com/photo-1550745165-9bc0b252726f?q=80&w=1200",
                         "https://images.unsplash.com/photo-1620916566398-39f1143ab7be?q=80&w=1200",
                         "https://images.unsplash.com/photo-1558591710-4b4a1ae0f04d?q=80&w=1200",

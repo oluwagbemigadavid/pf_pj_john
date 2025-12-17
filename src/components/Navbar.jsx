@@ -40,20 +40,20 @@ const Navbar = () => {
 
                 {/* Desktop Links */}
                 <div className="hidden md:flex gap-8 items-center">
-                    <Link href="#services" className="text-sm font-medium hover:text-gray-300 transition-colors">
+                    <Link href="/services" className="text-sm font-medium hover:text-gray-300 transition-colors">
                         Services
                     </Link>
-                    <Link href="#work" className="text-sm font-medium hover:text-gray-300 transition-colors">
+                    <Link href="/work" className="text-sm font-medium hover:text-gray-300 transition-colors">
                         Work
                     </Link>
-                    <Link href="#about" className="text-sm font-medium hover:text-gray-300 transition-colors">
+                    <Link href="/about" className="text-sm font-medium hover:text-gray-300 transition-colors">
                         About
                     </Link>
                 </div>
 
                 {/* Desktop CTA */}
                 <div className="hidden md:flex">
-                    <Button href="#contact" variant="primary" className="!px-5 !py-2 text-sm">
+                    <Button href="/contact" variant="primary" className="!px-5 !py-2 text-sm">
                         Let's Talk
                     </Button>
                 </div>
@@ -81,18 +81,18 @@ const Navbar = () => {
                  So we don't need another close button inside.
              */}
 
-                        <Link onClick={toggleMenu} href="#services" className="text-3xl font-bold tracking-tight hover:text-gray-300">
+                        <Link onClick={toggleMenu} href="/services" className="text-3xl font-bold tracking-tight hover:text-gray-300">
                             Services
                         </Link>
-                        <Link onClick={toggleMenu} href="#work" className="text-3xl font-bold tracking-tight hover:text-gray-300">
+                        <Link onClick={toggleMenu} href="/work" className="text-3xl font-bold tracking-tight hover:text-gray-300">
                             Work
                         </Link>
-                        <Link onClick={toggleMenu} href="#about" className="text-3xl font-bold tracking-tight hover:text-gray-300">
+                        <Link onClick={toggleMenu} href="/about" className="text-3xl font-bold tracking-tight hover:text-gray-300">
                             About
                         </Link>
                         <Link
                             onClick={toggleMenu}
-                            href="#contact"
+                            href="/contact"
                             className="mt-8 flex items-center gap-2 bg-white text-black px-8 py-3 rounded-full text-lg font-semibold hover:bg-gray-200 transition-colors"
                         >
                             Let's Talk <MoveRight size={20} />

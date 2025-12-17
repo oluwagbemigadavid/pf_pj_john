@@ -59,12 +59,12 @@ const FAQ = () => {
                     whileInView={{ opacity: 1, x: 0 }}
                     viewport={{ once: true }}
                     transition={{ duration: 0.6 }}
-                    className="sticky top-24"
+                    className="lg:sticky lg:top-24"
                 >
                     <span className="inline-block px-4 py-1.5 rounded-full border border-white/10 bg-white/5 text-sm text-gray-300 mb-6 font-medium">
                         ● FAQ's
                     </span>
-                    <h2 className="text-6xl md:text-8xl font-bold tracking-tighter mb-8">Answers</h2>
+                    <h2 className="text-6xl md:text-8xl  tracking-tighter mb-8">Answers</h2>
                     <p className="text-xl text-gray-400 max-w-sm mb-12 leading-relaxed">
                         Find answers to common questions about my design process, services etc...
                     </p>

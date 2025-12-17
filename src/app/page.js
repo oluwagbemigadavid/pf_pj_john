@@ -7,7 +7,7 @@ import Services from "@/components/Services";
 import Testimonials from "@/components/Testimonials";
 import FAQ from "@/components/FAQ";
 import Footer from "@/components/Footer";
-import { SmokeBackground } from "@/components/ui/smoke-background";
+import { WavyBackground } from "@/components/ui/wavy-background";
 
 const SectionDivider = () => (
   <div className="w-full h-1 bg-gradient-to-r from-transparent via-white/20 to-transparent max-w-[95%] mx-auto" />
@@ -17,9 +17,15 @@ export default function Home() {
   return (
     <main className="min-h-screen relative">
       {/* Fixed Background */}
-      <SmokeBackground
+      <WavyBackground
         className="hidden"
         containerClassName="fixed inset-0 z-0 h-screen w-full"
+        colors={["#ffffff", "#f0f0f0", "#e1e1e1"]}
+        waveWidth={50}
+        backgroundFill="black"
+        blur={10}
+        speed="fast"
+        waveOpacity={0.5}
       />
 
       {/* Content */}

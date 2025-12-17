@@ -27,7 +27,7 @@ const steps = [
 
 const Process = () => {
     return (
-        <section className="py-24 px-6 max-w-7xl mx-auto">
+        <section className="py-24 px-6 max-w-7xl mx-auto overflow-x-hidden">
             <div className="grid lg:grid-cols-2 gap-16 items-start">
                 {/* Left Column: Image */}
                 <motion.div
@@ -58,7 +58,7 @@ const Process = () => {
                         <span className="inline-block px-4 py-1.5 rounded-full border border-white/10 bg-white/5 text-sm text-gray-300 mb-6 font-medium">
                             ● Design process
                         </span>
-                        <h2 className="text-5xl md:text-7xl font-bold tracking-tighter mb-6">Process</h2>
+                        <h2 className="text-5xl md:text-7xl tracking-tighter mb-6">Process</h2>
                         <p className="text-xl text-gray-400 max-w-lg mb-8 leading-relaxed">
                             crafting bold visuals that inspire and elevate brands with thought process.
                         </p>
